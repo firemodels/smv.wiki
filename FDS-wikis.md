@@ -1,1 +1,1 @@
-[FDS  wikis](https://github.com/firemodels/fds/wiki)
+[click here to go to FDS wikis](https://github.com/firemodels/fds/wiki)
