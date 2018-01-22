@@ -102,14 +102,26 @@ placeholder for instructions to reboot cluster
 
 ### Powering down the cluster
 
-* login to the blaze console as root
-placeholder for instructions to power down cluster
+1. login to the blaze console as root, perform the following steps.  Login in directly as root .  DO NOT LOGIN FROM YOUR USER ACCOUNT.  (The POWER_OFF.sh script kill's all user processes so your user shell used to login as root would be killed)
+
+2. cd /usr/local/bin
+3. ./POWER_OFF.sh
+4. power_off
+5. press power button on UPSs located at the bottom of each cabinet (for now just blaze and burn cabinets)
+6. Turn off four circuit breakers on right side of room (back of cabinets)
+7. Turn off AC unit (this can be done at any time)
 
 ### Powering up the cluster (reverse of power down instructions)
 
-* Turn on (four) main circuit boxes for blaze (2 on left) and burn (2 on right). 
-* Wait few minutes - this gives the network switches time to "boot up" . 
-placeholder for power up instructions
+1. Turn on four circuit breakers on right side of room (back of cabinets).  Wait a few minutes to give the network switches a chance to boot up (they are computers too!)
+
+2. press power button on UPSs located at the bottom of each cabinet (for now just blaze and burn cabinets)
+
+3. login to the blaze console as root, perform the following steps.  Login in directly as root .  DO NOT LOGIN FROM YOUR USER ACCOUNT.  (The POWER_OFF.sh script kill's all user processes so your user shell used to login as root would be killed)
+
+4. cd /usr/local/bin
+5. ./POWER_ON.sh
+6. Turn on AC unit (this can be done at any time)
 
 ## Setting clocks to the correct time
 
