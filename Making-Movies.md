@@ -9,7 +9,7 @@ from [https://www.ffmpeg.org/download.html](https://www.ffmpeg.org/download.html
 
 The program **ffplay** may also be downloaded which is used as the name suggests to play the movies you create with ffmpeg. After downloading ffmpeg and ffplay, copy them to a directory that is in your PATH.
 
-ffmpeg generates movies in avi, mp4 and wmv formats.  You may also select the frame rate and bit rate to control the quality and size of the generated movie. 
+ffmpeg can generate movies in avi, mp4 or wmv formats.  You may also select the frame rate and bit rate to control the quality and size of the generated movie. 
 
 For the options as set in the dialog box below, Smokeview runs the following command
 
