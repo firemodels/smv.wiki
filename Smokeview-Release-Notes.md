@@ -5,8 +5,9 @@
 
 ## Smokeview 6.11.3 - (build: [SMV-6.11.3-0-g07cf98518-release](https://github.com/firemodels/smv/releases/tag/SMV-6.11.3)) November 17, 2026
 
-#### Usability
+#### Updates
 
+* [PR #2679: remove option to translate some menu and dialog entries](https://github.com/firemodels/smv/pull/2679)
 * [PR #2675: consolidate structured and unstructured boundary file menu entries](https://github.com/firemodels/smv/pull/2675)
 * [PR #2665: add averaging data option to geometry boundary files](https://github.com/firemodels/smv/pull/2665)
 
