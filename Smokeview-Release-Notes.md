@@ -12,9 +12,8 @@
 
 #### Fixes
 
-* [PR #2672: when drawing 3d smoke and fire use half-depth opacity when soot density is 0
-](https://github.com/firemodels/smv/pull/2672)
-* when drawing 3d smoke and fire use half-depth opacity when soot density is 0
+* [PR #2672: when drawing 3d smoke and fire use half-depth opacity when soot density is 0](https://github.com/firemodels/smv/pull/2672)
+* [PR #2670: prevent errant widgets from appearing in dialogs](https://github.com/firemodels/smv/pull/2670)
 * prevent errant widgets from appearing in dialogs
 * [PR #2663: offset vents relative to scene size using the depth buffer rather than grid cell size](https://github.com/firemodels/smv/pull/2663)
 * [PR #2660: hide terrain by default](https://github.com/firemodels/smv/pull/2657)
