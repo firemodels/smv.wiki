@@ -17,7 +17,7 @@
 * offset vents relative to scene size using the depth buffer rather than grid cell size
 * hide terrain by default
 * [PR #2657: hide terrain by default](https://github.com/firemodels/smv/pull/2657)
-* make resolution multiplier menu consistent with dialog (10 multipliers, dialog multiplier display)
+* [PR #2642: make resolution multiplier menu consistent with dialog (10 multipliers, dialog multiplier display)](https://github.com/firemodels/smv/pull/2642)
 
 ## Smokeview 6.11.2 - (build: [SMV-6.11.2-0-g27cbe5960-release](https://github.com/firemodels/smv/releases/tag/SMV-6.11.2)) July 9, 2026
 
