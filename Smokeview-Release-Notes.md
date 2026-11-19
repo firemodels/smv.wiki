@@ -1,8 +1,7 @@
 ## Most Recent Documentation/Downloads
 
-* [Downloads](https://pages.nist.gov/fds-smv/downloads.html)
 * [Documentation](https://pages.nist.gov/fds-smv/manuals.html)
-* [Smokeview Release Notes](https://pages.nist.gov/fds-smv/smv_readme.html)
+* [Downloads](https://pages.nist.gov/fds-smv/downloads.html)
 
 ## Smokeview 6.11.3 - (build: [SMV-6.11.3-0-g07cf98518-release](https://github.com/firemodels/smv/releases/tag/SMV-6.11.3)) November 17, 2026
 
