@@ -1,5 +1,3 @@
-# Smokeview Release Notes
-
 ## Most Recent Documentation/Downloads
 
 * [Downloads](https://pages.nist.gov/fds-smv/downloads.html)
