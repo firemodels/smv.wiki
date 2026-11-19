@@ -9,7 +9,7 @@
 #### Usability
 
 * [PR #2675: consolidate structured and unstructured boundary file menu entries](https://github.com/firemodels/smv/pull/2675)
-* add averaging data option to geometry boundary files
+* [PR #2665: add averaging data option to geometry boundary files](https://github.com/firemodels/smv/pull/2665)
 
 #### Fixes
 
