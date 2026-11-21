@@ -3,6 +3,11 @@
 * [Documentation](https://pages.nist.gov/fds-smv/manuals.html)
 * [Downloads](https://pages.nist.gov/fds-smv/downloads.html)
 
+<!--
+## Smokeview 6.11.4 - (build: [SMV-6.11.4-0-gxxxx-release](https://github.com/firemodels/smv/releases/tag/SMV-6.11.4)) November 20, 2026
+* [PR #2688: fix to SETSLICEAVERAGE script keyword](https://github.com/firemodels/smv/pull/2688)
+-->
+
 ## Smokeview 6.11.3 - (build: [SMV-6.11.3-0-g07cf98518-release](https://github.com/firemodels/smv/releases/tag/SMV-6.11.3)) November 17, 2026
 
 #### Updates
