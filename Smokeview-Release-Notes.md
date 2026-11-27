@@ -4,7 +4,9 @@
 * [Downloads](https://pages.nist.gov/fds-smv/downloads.html)
 
 <!--
-## Smokeview 6.11.4 - (build: [SMV-6.11.4-0-gxxxx-release](https://github.com/firemodels/smv/releases/tag/SMV-6.11.4)) November 24, 2026
+## Smokeview 6.11.4 - (build: [SMV-6.11.4-0-gxxxx-release](https://github.com/firemodels/smv/releases/tag/SMV-6.11.4)) November 26, 2026
+* [PR #2693: remove smokeview.ini from the installation so that global variables are initialized internally at startup](https://github.com/firemodels/smv/pull/2693)
+* [PR #2692: fix windows library build scripts to prevent overwrite of LIB variable needed by the linker…](https://github.com/firemodels/smv/pull/2692)
 * [PR #2691: move library directories under Source/LIBS to be consistent with the Build directory](https://github.com/firemodels/smv/pull/2691)
 * [PR #2690: remove smokediff and smokezip applications.  Add part2iso, an application for creating an isosurface from particles](https://github.com/firemodels/smv/pull/2690)
 * [PR #2689: add links to fds/smokeview downloads and fds issues o main smokeview README file](https://github.com/firemodels/smv/pull/2689)
